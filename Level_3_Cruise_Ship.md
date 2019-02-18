@@ -1,3 +1,5 @@
+[The Arrival](Level_1_Arrival) | [The Harbor](Level_2_Harbor) | **The Cruise Ship** | [On Deck](Level_4_Deck)
+
 # The Cruise Ship
 
 The survivors exit the saferoom into the lobby of the ship. To reach the upper decks, they have to use an elevator on the opposite side of the room.
