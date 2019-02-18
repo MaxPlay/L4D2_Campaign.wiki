@@ -4,4 +4,4 @@ This wiki means to structure the project and gives insight on what is currently 
 
 This wiki covers the following topics:
 * [Concepts](Concepts)
-* [Technical Documentation](Technical Documentation)
+* [Technical Documentation](Technical_Documentation)
